@@ -16,7 +16,7 @@ You can contribute to this project as a developer.
 3. Document your reasoning behind the changes. Explain why you wrote the code in the way you did. The code should explain what it does.
 4. If there's an existing issue related to the pull request, reference to it by adding something like References/Closes/Fixes/Resolves #305, where 305 is the issue number. [More info here](https://github.com/blog/1506-closing-issues-via-pull-requests).
 5. Please fill out the PR Template when making a PR.
-6. Use **Assignees** section to request for reviews.
+6. **Assignee section** should be used to show which team member has to take action next, if it is assigned to non-author, that means that person has to review it. If it is assigned to author that means author has to take some actions on the PR.
 7. Use **Reviewers** section to mention all the reviewers for that PR, in most cases it will be CODE_OWNERS.
 8. Resolve all the comments/conversations before merging the PR.
 9. All commits in a pull request will be squashed when merged, but when your PR is approved and passes our CI, it will eventually be live on production!
